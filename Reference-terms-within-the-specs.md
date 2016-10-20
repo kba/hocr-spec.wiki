@@ -7,7 +7,9 @@ To reference terms within the specs, we use the following scheme:
 | class            | element         | `<dfn element>ocr_page</dfn>`                 | `<{ocr_page}>`                   |
 | title property   | property        | `<dfn property>bbox</dfn>`                     | `'bbox'`                         |
 | metadata         | property        | `<dfn property>ocr-system</dfn>`              | `'ocr-system'`                   |
-| capability       | property value  | `<dfn for="ocr-capabilities">ocrp_lang</dfn>` | `''ocr-capabilities/ocrp_lang''` |
+| capability       | property value  | `<dfn for="ocr-capabilities">ocrp_lang</dfn>` (*) | `''ocr-capabilities/ocrp_lang''` |
+
+(*) If the property value is nested inside the property, then the `for`-attribute is not needed.
 
 This is based on the following mapping of terminologies:
 
@@ -16,3 +18,5 @@ This is based on the following mapping of terminologies:
 * **Metadata** are properties of the whole document, again key-value-pairs, so `property`/`value` fits
 * **Capabilities** can be classes or predefined values starting with `ocrp`. The latter are specific `values` for the metadata property `ocr-capabilities`.
 * **Profiles**: This is so underspecified at the moment that I skipped them for now.
+
+See https://tabatkins.github.io/bikeshed/ for more information.
