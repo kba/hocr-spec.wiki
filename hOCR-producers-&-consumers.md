@@ -13,3 +13,11 @@ hOCR consumers - Tools that take a hOCR file and do something useful with it, e.
 
 * [ocr-fileformat](https://github.com/UB-Mannheim/ocr-fileformat)
 * [gcv2hocr](https://github.com/dinosauria123/gcv2hocr)
+
+## OCR engine wrapper
+
+* [ocrodjvu](https://github.com/jwilk/ocrodjvu)
+
+## Visualization of hOCR
+
+* [hocrjs](https://github.com/kba/hocrjs)
