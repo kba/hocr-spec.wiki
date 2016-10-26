@@ -3,3 +3,4 @@
 * ABBYY XML
 * DjVu
 * PAGE
+* PDF
