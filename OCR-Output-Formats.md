@@ -1,0 +1,5 @@
+* hOCR
+* ALTO
+* ABBYY XML
+* DjVu
+* PAGE
