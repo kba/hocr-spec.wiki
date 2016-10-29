@@ -1,5 +1,5 @@
 * [hOCR](https://github.com/kba/hocr-spec)
-* ALTO
+* [ALTO](http://altoxml.github.io/)
 * ABBYY XML
 * DjVu
 * PAGE
