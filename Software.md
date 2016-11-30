@@ -3,7 +3,7 @@
 * [Tesseract](https://github.com/tesseract-ocr)
 * [OCRopy](https://github.com/tmbdev/ocropy)
 * [kraken](https://github.com/mittagessen/kraken)
-* CuneiForm
+* [CuneiForm](https://launchpad.net/cuneiform-linux)
 
 ## hOCR converters
 
