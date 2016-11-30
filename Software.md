@@ -1,7 +1,3 @@
-hOCR producers - Tools that output a hOCR file, e.g. OCR engines and tools that converts an output to hOCR from another format.
-
-hOCR consumers - Tools that take a hOCR file and do something useful with it, e.g. ground truth editor and tools that converts a hOCR file to another format.
-
 ## OCR engines
 
 * [Tesseract](https://github.com/tesseract-ocr)
